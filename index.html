@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Value EVs in Australia 2026 — $25k to $50k Buyer's Guide</title>
+<meta name="description" content="Every electric vehicle on sale in Australia between $25,000 and $50,000, ranked by performance, support network, warranty and brand. Updated April 2026.">
+<meta property="og:title" content="Best Value EVs in Australia 2026 — $25k to $50k">
+<meta property="og:description" content="10 electric vehicles ranked and compared for Australian buyers. Tap any car for full specs, warranty details and a direct link to the manufacturer.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Best Value EVs Australia 2026 — $25k to $50k">
+<meta name="twitter:description" content="10 EVs ranked by performance, support, warranty and brand for Australian buyers.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f1ec;
+    --surface: #ffffff;
+    --text: #1a1a18;
+    --muted: #6b6b62;
+    --accent: #1a6b3a;
+    --accent-light: #e8f5ee;
+    --accent2: #c8521a;
+    --accent2-light: #fdf0e8;
+    --border: #e0dcd4;
+    --gold: #b8962a;
+    --gold-light: #fdf8e8;
+    --blue: #1a4a7a;
+    --blue-light: #e8f0f8;
+    --red: #9a2020;
+    --red-light: #fce8e8;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  /* HEADER */
+  header {
+    background: var(--text);
+    color: #fff;
+    padding: 48px 24px 40px;
+    text-align: center;
+  }
+
+  .header-eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #7adc9a;
+    margin-bottom: 14px;
+    font-weight: 500;
+  }
+
+  header h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(28px, 5vw, 52px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 16px;
+    color: #fff;
+  }
+
+  header p {
+    font-size: 16px;
+    color: #a8a89e;
+    max-width: 560px;
+    margin: 0 auto 28px;
+    line-height: 1.7;
+  }
+
+  .score-legend {
+    display: inline-flex;
+    gap: 0;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 12px;
+  }
+
+  .score-legend span {
+    padding: 8px 14px;
+    border-right: 1px solid rgba(255,255,255,0.1);
+    color: #ccc;
+  }
+
+  .score-legend span:last-child { border-right: none; }
+  .score-legend strong { color: #7adc9a; display: block; font-size: 11px; }
+
+  /* SORTING BAR */
+  .controls {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+
+  .controls-label { font-size: 12px; color: var(--muted); margin-right: 4px; }
+
+  .sort-btn {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--muted);
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+
+  .sort-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .sort-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+  .results-count {
+    margin-left: auto;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  /* MAIN LAYOUT */
+  main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 16px 64px;
+  }
+
+  /* VEHICLE CARD */
+  .vehicle-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    margin-bottom: 16px;
+    overflow: hidden;
+    transition: box-shadow 0.2s, transform 0.2s;
+  }
+
+  .vehicle-card:hover {
+    box-shadow: 0 6px 28px rgba(0,0,0,0.1);
+    transform: translateY(-1px);
+  }
+
+  .vehicle-card.top-ranked {
+    border: 2px solid var(--accent);
+  }
+
+  /* CARD SUMMARY ROW */
+  .card-summary {
+    display: grid;
+    grid-template-columns: 100px 1fr auto;
+    gap: 0;
+    align-items: stretch;
+    cursor: pointer;
+  }
+
+  .car-thumb {
+    width: 100px;
+    height: 90px;
+    object-fit: cover;
+    display: block;
+    background: var(--bg);
+    flex-shrink: 0;
+  }
+
+  .car-thumb-placeholder {
+    width: 100px;
+    height: 90px;
+    background: linear-gradient(135deg, #e8e5df 0%, #d4d0c8 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    flex-shrink: 0;
+  }
+
+  .card-main {
+    padding: 14px 16px;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .car-rank-name {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+    flex-wrap: wrap;
+  }
+
+  .rank-num {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--text);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .rank-num.top1 { background: var(--gold); }
+  .rank-num.top2 { background: #888; }
+  .rank-num.top3 { background: #a0714a; }
+
+  .car-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  .car-type-pill {
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    background: var(--bg);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    font-weight: 500;
+    letter-spacing: 0.03em;
+  }
+
+  .top-pick-badge {
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    background: var(--accent-light);
+    color: var(--accent);
+    border: 1px solid #b8dfc8;
+    font-weight: 600;
+  }
+
+  .car-summary-text {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+
+  .card-pills {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .pill {
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+
+  .pill-green { background: var(--accent-light); color: #1a5a30; }
+  .pill-amber { background: var(--gold-light); color: #7a6010; }
+  .pill-red { background: var(--red-light); color: var(--red); }
+  .pill-blue { background: var(--blue-light); color: var(--blue); }
+  .pill-gray { background: #f0ede8; color: var(--muted); }
+
+  /* SCORE PANEL */
+  .card-score-panel {
+    padding: 14px 18px;
+    background: var(--bg);
+    border-left: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 90px;
+    gap: 4px;
+    flex-shrink: 0;
+  }
+
+  .score-big {
+    font-family: 'DM Serif Display', serif;
+    font-size: 34px;
+    line-height: 1;
+    color: var(--text);
+  }
+
+  .score-label {
+    font-size: 10px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    text-align: center;
+  }
+
+  .score-bar-mini {
+    width: 60px;
+    height: 4px;
+    background: var(--border);
+    border-radius: 2px;
+    overflow: hidden;
+    margin-top: 4px;
+  }
+
+  .score-bar-mini-fill {
+    height: 100%;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+
+  /* EXPAND BUTTON */
+  .expand-bar {
+    border-top: 1px solid var(--border);
+    padding: 10px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    background: #fafaf8;
+    transition: background 0.15s;
+  }
+
+  .expand-bar:hover { background: var(--bg); }
+
+  .expand-bar-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .price-display {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  .range-display {
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .expand-btn {
+    font-size: 12px;
+    color: var(--accent);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    user-select: none;
+  }
+
+  .expand-icon {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1.5px solid var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    transition: transform 0.25s;
+    flex-shrink: 0;
+  }
+
+  .expand-icon.open { transform: rotate(45deg); }
+
+  /* DETAIL PANEL */
+  .detail-panel {
+    display: none;
+    border-top: 1px solid var(--border);
+    padding: 24px 20px;
+    animation: slideDown 0.25s ease;
+  }
+
+  .detail-panel.open { display: block; }
+
+  @keyframes slideDown {
+    from { opacity: 0; transform: translateY(-6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 20px;
+  }
+
+  .detail-section h3 {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .spec-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+    font-size: 13px;
+    border-bottom: 1px solid #f0ede8;
+  }
+
+  .spec-row:last-child { border-bottom: none; }
+  .spec-key { color: var(--muted); }
+  .spec-val { font-weight: 500; color: var(--text); text-align: right; }
+
+  .score-breakdown {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .score-item {
+    background: var(--bg);
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+
+  .score-item-label {
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 6px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .score-item-label span { font-weight: 600; color: var(--text); }
+
+  .score-item-bar {
+    height: 6px;
+    background: var(--border);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  .score-item-fill { height: 100%; border-radius: 3px; }
+
+  .verdict-box {
+    background: var(--accent-light);
+    border: 1px solid #b8dfc8;
+    border-radius: 10px;
+    padding: 16px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #1a3a28;
+    margin-bottom: 16px;
+  }
+
+  .verdict-box strong { color: var(--accent); }
+
+  .full-assessment {
+    font-size: 14px;
+    line-height: 1.75;
+    color: #3a3a32;
+    margin-bottom: 16px;
+  }
+
+  .full-assessment p { margin-bottom: 12px; }
+  .full-assessment p:last-child { margin-bottom: 0; }
+
+  .website-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--accent);
+    text-decoration: none;
+    border: 1.5px solid var(--accent);
+    padding: 8px 18px;
+    border-radius: 8px;
+    transition: all 0.15s;
+  }
+
+  .website-link:hover {
+    background: var(--accent);
+    color: #fff;
+  }
+
+  .caveats {
+    font-size: 12px;
+    color: var(--muted);
+    background: var(--bg);
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-top: 14px;
+    line-height: 1.6;
+    border: 1px solid var(--border);
+  }
+
+  /* FOOTER */
+  footer {
+    text-align: center;
+    padding: 32px 16px;
+    font-size: 12px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+  }
+
+  /* Responsive */
+  @media (max-width: 600px) {
+    .card-summary {
+      grid-template-columns: 80px 1fr auto;
+    }
+    .car-thumb, .car-thumb-placeholder { width: 80px; height: 80px; }
+    .card-score-panel { min-width: 70px; padding: 10px 12px; }
+    .score-big { font-size: 26px; }
+    .detail-grid { grid-template-columns: 1fr; }
+    .score-breakdown { grid-template-columns: 1fr; }
+    .score-legend { display: none; }
+    .controls { gap: 6px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-eyebrow">Australia · April 2026 · Urban EV Guide</div>
+  <h1>Best Value EVs<br>$25k–$50k</h1>
+  <p>Every electric vehicle currently on sale in Australia in this price range, ranked by performance, support, warranty and brand. Tap any car to read the full assessment.</p>
+  <div class="score-legend">
+    <span><strong>40%</strong>Performance</span>
+    <span><strong>30%</strong>Support</span>
+    <span><strong>20%</strong>Warranty</span>
+    <span><strong>10%</strong>Brand</span>
+  </div>
+</header>
+
+<div class="controls">
+  <span class="controls-label">Sort by:</span>
+  <button class="sort-btn active" onclick="sortCards('score', this)">Score</button>
+  <button class="sort-btn" onclick="sortCards('price', this)">Price</button>
+  <button class="sort-btn" onclick="sortCards('range', this)">Range</button>
+  <button class="sort-btn" onclick="sortCards('name', this)">A–Z</button>
+  <span class="results-count" id="results-count">10 vehicles</span>
+</div>
+
+<main id="cards-container">
+  <!-- Cards injected by JS -->
+</main>
+
+<footer>
+  <p>Data sourced from RACV, CarsGuide, CarExpert, EV Central &amp; manufacturer sites · Last updated April 2026</p>
+  <p style="margin-top:6px;">Prices are drive-away or manufacturer suggested retail where stated · Scores are editorial assessments based on publicly available data</p>
+  <p style="margin-top:10px; font-size:11px; color:#888;">Built for personal use · Share freely</p>
+</footer>
+
+<script>
+const vehicles = [
+  {
+    id: "kia-ev3",
+    name: "Kia EV3",
+    type: "Small SUV",
+    madeIn: "South Korea",
+    madeInFlag: "🇰🇷",
+    price: "From $48,990 d/a",
+    priceNum: 48990,
+    rangeKm: 490,
+    rangeDisplay: "430–560 km",
+    topPick: true,
+    thumb: "https://www.kia.com/content/dam/kwcms/kme/global/en/assets/contents/utility/find-a-car/vehicles/ev3/ev3-at-a-glance/ev3-at-glance-main.png",
+    thumbFallback: "🚗",
+    website: "https://www.kia.com/au/vehicles/ev3.html",
+    websiteLabel: "Kia Australia — EV3",
+    summary: "Kia's best-in-class small EV with the most trustworthy dealer network in this price bracket. Built on the proven E-GMP platform alongside the Ioniq 5 and EV6.",
+    pills: [
+      { label: "Top pick", cls: "pill-green" },
+      { label: "7yr warranty", cls: "pill-green" },
+      { label: "Best support network", cls: "pill-green" }
+    ],
+    specs: {
+      "Power": "150 kW / 310 Nm",
+      "Drive": "Front-wheel drive",
+      "0–100 km/h": "~7.5 sec",
+      "Battery": "58.3 kWh (std) / 81.4 kWh (LR)",
+      "DC Charging": "102–128 kW",
+      "10–80% charge": "~30 min",
+      "ANCAP Safety": "5 stars",
+      "V2L (Vehicle-to-Load)": "Yes"
+    },
+    warranty: { vehicle: "7 years / unlimited km", battery: "7 years / 160,000 km" },
+    scores: { performance: 82, support: 95, warranty: 80, brand: 90 },
+    verdict: "The Kia EV3 is the standout recommendation for buyers who prioritise ownership peace of mind alongside genuine EV performance. Kia's 7-year unlimited-kilometre warranty and hundreds of Australian dealers make it the safest long-term buy in this segment.",
+    assessment: `<p>The Kia EV3 fills a critical gap in the market: a genuinely capable small SUV with a brand you can trust, backed by a dealer network that covers Australia from capital cities to regional centres. Unlike most Chinese rivals, you won't have to wonder whether there's a service centre in your city — with Kia there almost certainly is.</p>
+<p>Built on the same E-GMP platform as the Ioniq 5, EV6 and EV9, the EV3 benefits from Hyundai-Kia's years of EV development. The platform is mature, reliable, and internationally well-regarded. Real-world range sits between 430–490 km for the standard battery, with the Long Range pushing past 560 km — more than enough for any urban use case.</p>
+<p>The cabin is excellent for the price: a 12.3-inch driver display, 12.3-inch infotainment screen, wireless CarPlay/Android Auto, and V2L capability come standard. The EV3 drives with a refinement that puts it ahead of most Chinese competitors — the ride is composed, steering well-weighted, and the one-pedal driving (iPedal 3.0) system is among the best available.</p>
+<p>The main drawback is price. At $48,990 drive-away for the entry Air grade, it's one of the pricier options in this guide. The GT-Line climbs to $65,000+, which is out of budget. But the Earth grade at around $55k is the sweet spot. For buyers who can stretch to $50k, the EV3 Air remains within this guide's range and is exceptional value for the quality and support on offer.</p>`,
+    caveats: "GT-Line exceeds $50k budget. Entry Air trim is the value pick. No AWD variant yet in Australia."
+  },
+  {
+    id: "mg4",
+    name: "MG4 EV",
+    type: "Hatchback",
+    madeIn: "China",
+    madeInFlag: "🇨🇳",
+    price: "From $37,990 d/a",
+    priceNum: 37990,
+    rangeKm: 435,
+    rangeDisplay: "350–520 km",
+    topPick: false,
+    thumb: "https://media.drive.com.au/obj/tx_q:70,rs:auto:1920:0:1/driveau/upload/cms/ads/202405/mg-mg4-ev-hatch-MG4EVHATCH.jpg",
+    thumbFallback: "🚙",
+    website: "https://www.mgmotor.com.au/models/mg4",
+    websiteLabel: "MG Australia — MG4",
+    summary: "The MG4 offers the best warranty in this price bracket — up to 10 years — with genuinely rear-wheel-drive dynamics that punch well above its affordable price tag.",
+    pills: [
+      { label: "10yr warranty option", cls: "pill-green" },
+      { label: "RWD dynamics", cls: "pill-blue" },
+      { label: "Established network", cls: "pill-green" }
+    ],
+    specs: {
+      "Power": "150–245 kW",
+      "Drive": "Rear-wheel drive",
+      "0–100 km/h": "7.7 sec (base)",
+      "Battery": "51 kWh or 64 kWh",
+      "DC Charging": "88–135 kW",
+      "10–80% charge": "~35 min",
+      "ANCAP Safety": "5 stars",
+      "V2L (Vehicle-to-Load)": "Yes"
+    },
+    warranty: { vehicle: "10 years / 250,000 km*", battery: "7 years / unlimited km" },
+    scores: { performance: 78, support: 75, warranty: 90, brand: 65 },
+    verdict: "MG4's 10-year warranty (requiring scheduled dealer servicing) is the headline here. Rear-wheel drive gives it a dynamic edge over Chinese front-drive rivals, and MG's dealer presence is significantly more established than newer brands.",
+    assessment: `<p>The MG4 was, until recently, the undisputed king of Australian budget EVs — and it still has a very strong case. The rear-wheel-drive layout is a genuine differentiator at this price: it delivers a more involving, controlled driving experience compared to front-drive Chinese rivals that can feel floaty under hard acceleration.</p>
+<p>MG Motor is backed by SAIC, one of China's largest automotive groups, and has a meaningfully larger Australian dealer network than most Chinese EV brands. While it's not at Kia/Hyundai level, servicing and parts availability are notably better than brands like Geely, Chery or Jaecoo that are still building their infrastructure.</p>
+<p>The 10-year / 250,000 km extended warranty is the best headline warranty available in this price bracket, but it requires scheduled servicing within the MG dealer network — a reasonable condition that most owners will meet anyway. The standard 5-year warranty applies if you don't keep up servicing.</p>
+<p>The 64 kWh battery version (Excite 64 or Essence) delivers real-world range approaching 500 km, which is impressive for the price. The dual-motor Mulan variant (XPOWER) is genuinely quick at 0-100 in 3.8 seconds, though it sits above $50k.</p>`,
+    caveats: "10-year warranty requires on-time servicing within MG network. Some trim levels exceed $50k. MG brand recognition lower than Korean or Japanese rivals."
+  },
+  {
+    id: "byd-dolphin",
+    name: "BYD Dolphin",
+    type: "Hatchback",
+    madeIn: "China",
+    madeInFlag: "🇨🇳",
+    price: "From $29,990",
+    priceNum: 32000,
+    rangeKm: 380,
+    rangeDisplay: "340–427 km",
+    topPick: false,
+    thumb: "https://bydautomotive.com.au/wp-content/uploads/2023/07/BYD-DOLPHIN-HERO-IMAGE-1.jpg",
+    thumbFallback: "🐬",
+    website: "https://bydautomotive.com.au/byd-dolphin/",
+    websiteLabel: "BYD Australia — Dolphin",
+    summary: "Australia's best-selling budget EV and the value benchmark for the segment. BYD makes its own battery cells — the Blade Battery is among the safest and most durable in the industry.",
+    pills: [
+      { label: "Proven Blade Battery", cls: "pill-green" },
+      { label: "Excellent value", cls: "pill-blue" },
+      { label: "Service improving", cls: "pill-amber" }
+    ],
+    specs: {
+      "Power": "70–150 kW",
+      "Drive": "Front-wheel drive",
+      "0–100 km/h": "7.0 sec (Premium)",
+      "Battery": "44.9 kWh or 60.4 kWh",
+      "DC Charging": "60–85 kW",
+      "10–80% charge": "~35–50 min",
+      "ANCAP Safety": "5 stars",
+      "V2L (Vehicle-to-Load)": "No"
+    },
+    warranty: { vehicle: "6 years / 150,000 km", battery: "8 years / 160,000 km" },
+    scores: { performance: 72, support: 62, warranty: 75, brand: 70 },
+    verdict: "Remarkable value for money with BYD's proprietary Blade Battery technology — among the safest and most durable EV cells globally. Service network is actively expanding but not yet at Korean/Japanese levels.",
+    assessment: `<p>The BYD Dolphin has been one of Australia's best-selling EVs for good reason: it delivers an extraordinary amount of car for the money. At around $32–45k drive-away depending on variant, it competes on features with cars costing significantly more from traditional brands.</p>
+<p>The BYD Blade Battery deserves special mention. Unlike most EVs that use cylindrical or pouch cells, BYD's proprietary blade-format LFP cells are woven directly into the battery structure. This results in better thermal stability (making thermal runaway much less likely), longer cycle life, and improved energy density. It's genuinely world-class battery technology.</p>
+<p>Performance from the 150kW Premium model is punchy — 0-100 in 7 seconds feels very quick in urban conditions. The interior is modern and well-equipped, with a rotating infotainment screen as a distinctive party trick.</p>
+<p>The honest caveat is BYD's service network. Australia's BYD CEO has publicly acknowledged "we've got work to do" on aftersales. The network is expanding aggressively (100 to 150 dealers by mid-2026) and parts availability is improving (95% fill rate claimed), but it hasn't yet reached the maturity of Kia or Hyundai. For most city-dwellers in Ballarat, Melbourne, or other urban centres, a BYD dealer will be accessible — but check your local area first.</p>`,
+    caveats: "Service wait times reported by some owners. No V2L capability. 6yr vehicle warranty shorter than some rivals. Slower DC charging speed vs competition."
+  },
+  {
+    id: "byd-atto2",
+    name: "BYD Atto 2",
+    type: "Small SUV",
+    madeIn: "China",
+    madeInFlag: "🇨🇳",
+    price: "From $31,990",
+    priceNum: 34000,
+    rangeKm: 345,
+    rangeDisplay: "345 km",
+    topPick: false,
+    thumb: "https://bydautomotive.com.au/wp-content/uploads/2025/06/BYD-Atto-2-Listing.jpg",
+    thumbFallback: "🚘",
+    website: "https://bydautomotive.com.au/byd-atto-2/",
+    websiteLabel: "BYD Australia — Atto 2",
+    summary: "Australia's cheapest electric SUV. A surprisingly well-equipped small SUV form factor at a hatchback price, making it an excellent urban runabout with SUV practicality.",
+    pills: [
+      { label: "Cheapest electric SUV", cls: "pill-green" },
+      { label: "Blade Battery", cls: "pill-blue" },
+      { label: "Urban ideal", cls: "pill-blue" }
+    ],
+    specs: {
+      "Power": "130 kW / 290 Nm",
+      "Drive": "Front-wheel drive",
+      "0–100 km/h": "~8.0 sec",
+      "Battery": "51.13 kWh LFP",
+      "DC Charging": "88 kW",
+      "10–80% charge": "~35 min",
+      "ANCAP Safety": "Pending",
+      "V2L (Vehicle-to-Load)": "Yes"
+    },
+    warranty: { vehicle: "6 years / 150,000 km", battery: "8 years / 160,000 km" },
+    scores: { performance: 65, support: 62, warranty: 75, brand: 70 },
+    verdict: "Australia's most affordable electric SUV delivers SUV practicality at a hatchback price. 345 km range is more than sufficient for daily urban use, and the V2L capability adds real utility.",
+    assessment: `<p>The BYD Atto 2 is a revelation at its price point. At just $31,990 before on-roads, you're getting a genuine five-seat SUV with 180mm of ground clearance, a 10.1-inch touchscreen, BYD's Blade Battery tech, and even vehicle-to-load (V2L) capability — features you'd expect to pay much more for.</p>
+<p>The 345 km WLTP range is the weakest point in a direct comparison, but in practice, urban drivers in Ballarat averaging 50–70 km/day would charge once every 4–5 days. This is not a road-trip car, but as a second car or primary urban vehicle it is near perfect.</p>
+<p>The V2L feature is particularly useful — you can power appliances, camping gear, or even a second device from the car's battery. At this price, that's genuinely impressive.</p>
+<p>The Atto 2 shares BYD's expanding service network with the Dolphin and Atto 3. ANCAP testing was pending at launch, so safety rating should be confirmed before purchase. The 130 kW motor is adequate rather than exciting, but in urban traffic it feels more than sufficient.</p>`,
+    caveats: "ANCAP safety rating pending. Shortest range in this guide. 6yr vehicle warranty. BYD service network still maturing."
+  },
+  {
+    id: "byd-atto3",
+    name: "BYD Atto 3",
+    type: "Medium SUV",
+    madeIn: "China",
+    madeInFlag: "🇨🇳",
+    price: "From $39,990",
+    priceNum: 42000,
+    rangeKm: 420,
+    rangeDisplay: "345–420 km",
+    topPick: false,
+    thumb: "https://bydautomotive.com.au/wp-content/uploads/2022/09/BYD-Atto-3-hero-image.jpg",
+    thumbFallback: "🚙",
+    website: "https://bydautomotive.com.au/byd-atto-3/",
+    websiteLabel: "BYD Australia — Atto 3",
+    summary: "The EV that introduced Australia to BYD and proved Chinese EVs could compete. Still a solid, well-rounded medium SUV packed with features at a competitive price.",
+    pills: [
+      { label: "BYD's proven pioneer", cls: "pill-blue" },
+      { label: "Medium SUV space", cls: "pill-green" },
+      { label: "Active local support", cls: "pill-amber" }
+    ],
+    specs: {
+      "Power": "150 kW / 310 Nm",
+      "Drive": "Front-wheel drive",
+      "0–100 km/h": "7.3 sec",
+      "Battery": "49.9 kWh or 60.5 kWh",
+      "DC Charging": "88 kW",
+      "10–80% charge": "~40 min",
+      "ANCAP Safety": "5 stars",
+      "V2L (Vehicle-to-Load)": "Yes"
+    },
+    warranty: { vehicle: "6 years / 150,000 km", battery: "8 years / 160,000 km" },
+    scores: { performance: 70, support: 65, warranty: 75, brand: 72 },
+    verdict: "BYD's original Australian hit. Now slightly overshadowed by newer rivals, but still a solid choice with 5-star ANCAP safety, a proven track record in Australia, and BYD's improving service network.",
+    assessment: `<p>The Atto 3 was BYD's beachhead in Australia and it still holds up well. It's meaningfully larger inside than the Dolphin hatch, with practical boot space and a comfortable rear bench — a proper family SUV at a competitive price.</p>
+<p>The quirky interior design with guitar-string-inspired air vents and a yoga mat-textured centre console divides opinion, but functionality is solid. The rotating 12.3-inch touchscreen is a genuine party trick. ANCAP gave it 5 stars, which adds confidence to the purchase.</p>
+<p>Where it now falls slightly short is against newer rivals: the Kia EV3 and Geely EX5 have both arrived at similar or lower prices with more advanced tech and better range. An Atto 3 Evo with 800V charging is expected later in 2026 — if timing allows, waiting for that update would be worthwhile.</p>
+<p>For buyers who want a proven, tested BYD with a track record in Australia (it launched in 2022 and has significant real-world data), the Atto 3 remains a sensible choice. Just be aware the service network, while improving, still has room to grow.</p>`,
+    caveats: "Evo update with 800V charging expected mid-2026. DC charging (88kW) is slower than newer rivals. 6yr vehicle warranty shorter than Korean competition."
+  },
+  {
+    id: "gwm-ora",
+    name: "GWM Ora",
+    type: "Hatchback",
+    madeIn: "Thailand",
+    madeInFlag: "🇹🇭",
+    price: "From $35,990 d/a",
+    priceNum: 35990,
+    rangeKm: 400,
+    rangeDisplay: "320–420 km",
+    topPick: false,
+    thumb: "https://www.gwm.com.au/wp-content/uploads/2022/08/GWM-ORA-COLOUR-COMPARISON.png",
+    thumbFallback: "🐱",
+    website: "https://www.gwm.com.au/vehicles/ora/",
+    websiteLabel: "GWM Australia — Ora",
+    summary: "GWM has been operating in Australia since 2008 — one of the most established Chinese brands here. The Ora's retro-chic style and 7-year unlimited warranty offer charm with confidence.",
+    pills: [
+      { label: "In AU since 2008", cls: "pill-green" },
+      { label: "7yr unlimited warranty", cls: "pill-green" },
+      { label: "Distinctive styling", cls: "pill-blue" }
+    ],
+    specs: {
+      "Power": "126 kW / 250 Nm",
+      "Drive": "Front-wheel drive",
+      "0–100 km/h": "8.5 sec",
+      "Battery": "57.7–63.5 kWh LFP",
+      "DC Charging": "80 kW",
+      "10–80% charge": "~45 min",
+      "ANCAP Safety": "5 stars (prev gen)",
+      "V2L (Vehicle-to-Load)": "No"
+    },
+    warranty: { vehicle: "7 years / unlimited km", battery: "8 years / unlimited km" },
+    scores: { performance: 62, support: 72, warranty: 85, brand: 60 },
+    verdict: "GWM's 16-year Australian history means a more established parts and service ecosystem than most Chinese EV rivals. The 7-year unlimited warranty and 8-year unlimited battery warranty are standout coverage in this price range.",
+    assessment: `<p>Great Wall Motors (GWM) is a genuinely different proposition to the many new Chinese EV brands flooding Australia. Having traded here since 2008, GWM has built a real dealer network, trained local technicians, and established parts supply chains that newer entrants simply don't have yet.</p>
+<p>The Ora hatchback gets a meaningful 2026 update: the new Lux variant brings a 57.7 kWh LFP battery (up from the previous NMC chemistry) and up to 400 km WLTP range, with production shifting to Thailand. The distinctive retro-bubble design is genuinely charming and stands out in a segment full of anonymous-looking hatches.</p>
+<p>Performance is modest — 126 kW and 8.5 seconds to 100 km/h isn't quick by modern EV standards. DC charging at 80 kW is also slower than most rivals. But for an urban driver who charges at home overnight, neither of these matters much day-to-day.</p>
+<p>The 8-year unlimited kilometre battery warranty is one of the best in this price bracket, and GWM's servicing costs (averaging $127 per service) are the lowest of any EV in this segment — a meaningful long-term saving.</p>`,
+    caveats: "Slowest 0-100 and DC charging speed in this guide. No V2L. Retro styling polarising. Updated 2026 variant just arriving — check local availability."
+  },
+  {
+    id: "geely-ex5",
+    name: "Geely EX5",
+    type: "Medium SUV",
+    madeIn: "China",
+    madeInFlag: "🇨🇳",
+    price: "From $44,584 d/a",
+    priceNum: 44584,
+    rangeKm: 462,
+    rangeDisplay: "450–475 km",
+    topPick: false,
+    thumb: "https://media.drive.com.au/obj/tx_q:70,rs:auto:1920:0:1/driveau/upload/cms/ads/202412/geely-ex5-suv-GEELYEX5SUV.jpg",
+    thumbFallback: "🚘",
+    website: "https://geely.com.au/models/ex5",
+    websiteLabel: "Geely Australia — EX5",
+    summary: "Backed by the company that owns Volvo, Polestar and Lotus. The EX5 delivers a near-luxury interior experience at a mid-range price — the best interior quality in this price segment.",
+    pills: [
+      { label: "Volvo/Polestar parent", cls: "pill-blue" },
+      { label: "Luxury-grade interior", cls: "pill-green" },
+      { label: "7yr unlimited warranty", cls: "pill-green" }
+    ],
+    specs: {
+      "Power": "160 kW / 320 Nm",
+      "Drive": "Front-wheel drive",
+      "0–100 km/h": "~8.0 sec",
+      "Battery": "68.4 kWh LFP",
+      "DC Charging": "100 kW",
+      "10–80% charge": "~35 min",
+      "ANCAP Safety": "Testing pending",
+      "V2L (Vehicle-to-Load)": "Yes"
+    },
+    warranty: { vehicle: "7 years / unlimited km", battery: "8 years / unlimited km" },
+    scores: { performance: 72, support: 55, warranty: 88, brand: 62 },
+    verdict: "Geely's EV SUV offers a near-luxury experience (ventilated massaging seats, panoramic roof, 15.4\" screen) at mid-range pricing. The company's Volvo/Polestar pedigree adds credibility, but the Australian service network is still maturing.",
+    assessment: `<p>The Geely EX5 is the most impressive product in this list on a features-per-dollar basis. For around $45,000 drive-away you get: a 15.4-inch rotating touchscreen, ventilated and massaging front seats, panoramic sunroof, an enormous 475 km range from a 68.4 kWh battery, and one of the most premium-feeling interiors in the segment — all from a company that owns Volvo, Polestar, and Lotus.</p>
+<p>Geely's global automotive credentials are significant. While the Geely brand itself is new to Australia (launched in 2025), it is emphatically not a startup — it's one of China's most sophisticated automotive groups, with decades of premium vehicle engineering experience through its Volvo partnership.</p>
+<p>The caveat is the Australian dealer and service network. Geely is building its local presence, but as of early 2026 it does not have the coverage of MG or GWM, let alone Kia or Hyundai. Software issues noted at launch have been largely resolved via OTA updates. Apple CarPlay is now available. The 7-year unlimited warranty and 8-year unlimited battery warranty are among the best in this guide.</p>
+<p>If you're in a major city, the Geely EX5 is a genuinely compelling package. If you're in a regional area or want maximum service accessibility, the Kia EV3 or MG4 may be safer bets.</p>`,
+    caveats: "Service network still developing in Australia. ANCAP testing pending. Front-wheel drive only limits performance in wet conditions. OTA updates have been frequent (which is good and bad)."
+  },
+  {
+    id: "chery-e5",
+    name: "Chery E5",
+    type: "Small SUV",
+    madeIn: "China",
+    madeInFlag: "🇨🇳",
+    price: "From $36,990 d/a",
+    priceNum: 36990,
+    rangeKm: 430,
+    rangeDisplay: "430 km",
+    topPick: false,
+    thumb: "https://media.drive.com.au/obj/tx_q:70,rs:auto:1920:0:1/driveau/upload/cms/ads/202306/chery-omoda-e5-suv-CHORODE5SUV.jpg",
+    thumbFallback: "🚙",
+    website: "https://www.cheryaustralia.com.au/omoda-e5",
+    websiteLabel: "Chery Australia — E5",
+    summary: "Chery's electric SUV brings sharp pricing and competitive specs, including 130kW DC charging (updated mid-2025) and a solid 430km range — all at a sub-$40k drive-away price.",
+    pills: [
+      { label: "130kW DC charging", cls: "pill-blue" },
+      { label: "Strong range for price", cls: "pill-green" },
+      { label: "New to AU market", cls: "pill-amber" }
+    ],
+    specs: {
+      "Power": "155 kW / 340 Nm",
+      "Drive": "Front-wheel drive",
+      "0–100 km/h": "7.5 sec",
+      "Battery": "58.9 kWh LFP",
+      "DC Charging": "130 kW",
+      "10–80% charge": "~28 min",
+      "ANCAP Safety": "5 stars",
+      "V2L (Vehicle-to-Load)": "Yes"
+    },
+    warranty: { vehicle: "5 years / unlimited km", battery: "8 years / 160,000 km" },
+    scores: { performance: 74, support: 50, warranty: 68, brand: 45 },
+    verdict: "Strong specs and 130kW DC fast charging at a sub-$40k price are impressive. Chery is a major global automaker but relatively new to Australia, so service infrastructure is still being established.",
+    assessment: `<p>The Chery E5 is one of the technical standouts in this price range. The mid-2025 update brought 130 kW DC charging speeds — faster than the Kia EV3, BYD Dolphin, or Geely EX5 — meaning a 30–80% charge in around 28 minutes. At under $40k drive-away, that's genuinely impressive.</p>
+<p>The 430 km WLTP range is competitive, and 5-star ANCAP safety rating adds confidence. The interior is modern and functional with V2L capability. Performance at 7.5 seconds 0–100 km/h is acceptable for this price bracket.</p>
+<p>The key limitation is brand and support maturity in Australia. Chery is not a small company — it's one of China's largest automakers with millions of cars sold globally — but its Australian dealer network is modest at present. The 5-year vehicle warranty is also shorter than rivals like Kia (7yr) and MG (10yr option).</p>
+<p>Torque steer under hard acceleration is a known limitation (shared with the Jaecoo J5 which uses the same platform). For city driving this rarely manifests, but it's worth a test drive to check comfort level. The Chery E5 is a solid choice for budget-focused buyers who prioritise fast charging and range.</p>`,
+    caveats: "Shorter vehicle warranty (5yr) vs key rivals. Service network limited. Torque steer under hard acceleration. Brand recognition lower than Korean/Japanese rivals."
+  },
+  {
+    id: "jaecoo-j5",
+    name: "Jaecoo J5 EV",
+    type: "Small SUV",
+    madeIn: "China",
+    madeInFlag: "🇨🇳",
+    price: "From $36,990 d/a",
+    priceNum: 36990,
+    rangeKm: 402,
+    rangeDisplay: "402 km",
+    topPick: false,
+    thumb: "https://media.drive.com.au/obj/tx_q:70,rs:auto:1920:0:1/driveau/upload/cms/ads/202501/jaecoo-j5-electric-suv-JACJ5ESUV.jpg",
+    thumbFallback: "🚙",
+    website: "https://omoda-jaecoo.com.au/jaecoo/j5-ev/",
+    websiteLabel: "Jaecoo Australia — J5 EV",
+    summary: "Jaecoo's SUV cuts a handsome, Range Rover-inspired figure and is packed with kit. Shares the Chery E5's platform with excellent DC charging speeds and a market-leading 8-year unlimited warranty.",
+    pills: [
+      { label: "8yr unlimited warranty", cls: "pill-green" },
+      { label: "130kW DC charging", cls: "pill-blue" },
+      { label: "Lowest service cost", cls: "pill-green" }
+    ],
+    specs: {
+      "Power": "155 kW / 288 Nm",
+      "Drive": "Front-wheel drive",
+      "0–100 km/h": "7.7 sec",
+      "Battery": "58.9 kWh LFP",
+      "DC Charging": "130 kW",
+      "10–80% charge": "~28 min",
+      "ANCAP Safety": "5 stars target",
+      "V2L (Vehicle-to-Load)": "Yes"
+    },
+    warranty: { vehicle: "8 years / unlimited km", battery: "8 years / unlimited km" },
+    scores: { performance: 68, support: 48, warranty: 92, brand: 42 },
+    verdict: "The Jaecoo J5's 8-year unlimited vehicle AND battery warranty is exceptional for this price — better coverage than Kia's 7-year. Lowest annual servicing cost of any EV in this segment. Brand and support infrastructure are the main cautions.",
+    assessment: `<p>The Jaecoo J5 EV is a late arrival that makes an immediate impression. Its boxy, Range Rover-inspired styling stands out among the anonymous shapes of most budget EVs, and the interior quality is impressive for the price — a silicone-coated synthetic leather that genuinely resists scratches and wipes clean easily.</p>
+<p>The headline number is the warranty: 8 years / unlimited kilometres for both the vehicle AND the battery. This is better than Kia's 7-year and matches or beats anything in this price bracket. Combined with the lowest annual servicing cost in the segment (a fraction of what the MG S5 EV or Kia EV3 charge), the total cost of ownership case is very strong.</p>
+<p>The 130 kW DC charging is shared with the Chery E5 (same platform) and is among the fastest available in this price range. The 402 km WLTP range is adequate for urban use.</p>
+<p>The limitations are honest: torque steer under hard acceleration, light and uncommunicative steering, and a somewhat laggy infotainment system are criticisms reviewers have noted. Jaecoo's Australian presence is very new — the J5 only launched in January 2026 — meaning the service infrastructure is thin. The brand has sold 2,300+ J7 SUVs in its first year in Australia, suggesting reasonable business viability, but the EV-specific support structure needs time to develop.</p>`,
+    caveats: "Brand very new to EV market in Australia. ANCAP testing pending. Torque steer noted by reviewers. Service network minimal at present. Laggy infotainment."
+  },
+  {
+    id: "mg4-urban",
+    name: "MG4 Urban",
+    type: "Hatchback",
+    madeIn: "China",
+    madeInFlag: "🇨🇳",
+    price: "From $31,990 d/a",
+    priceNum: 31990,
+    rangeKm: 370,
+    rangeDisplay: "323–415 km",
+    topPick: false,
+    thumb: "https://media.drive.com.au/obj/tx_q:70,rs:auto:1920:0:1/driveau/upload/cms/ads/202405/mg-mg4-ev-hatch-MG4EVHATCH.jpg",
+    thumbFallback: "🚗",
+    website: "https://www.mgmotor.com.au/models/mg4",
+    websiteLabel: "MG Australia — MG4 Urban",
+    summary: "MG's newest budget entry arrives April 2026 at $31,990 drive-away — undercutting the BYD Dolphin. Combines MG's established dealer network with a simplified but well-equipped hatch package.",
+    pills: [
+      { label: "Arriving April 2026", cls: "pill-amber" },
+      { label: "Established MG network", cls: "pill-green" },
+      { label: "Competitive price", cls: "pill-green" }
+    ],
+    specs: {
+      "Power": "~125–150 kW est.",
+      "Drive": "Rear-wheel drive",
+      "0–100 km/h": "~8 sec est.",
+      "Battery": "43 kWh / 54 kWh",
+      "DC Charging": "~88 kW est.",
+      "10–80% charge": "~35 min est.",
+      "ANCAP Safety": "5 stars (MG4)",
+      "V2L (Vehicle-to-Load)": "TBC"
+    },
+    warranty: { vehicle: "10 years / 250,000 km*", battery: "7 years / unlimited km" },
+    scores: { performance: 65, support: 74, warranty: 88, brand: 65 },
+    verdict: "The MG4 Urban promises MG's established dealer support and 10-year warranty at an entry-level price of $31,990 drive-away — but it launches in April 2026 so full independent reviews are not yet available.",
+    assessment: `<p>The MG4 Urban is one of the most anticipated budget EVs of 2026. At $31,990 drive-away, it undercuts the BYD Dolphin by a meaningful margin while carrying the MG4 nameplate — which has already proven itself as a solid, rear-wheel drive EV with genuine driving character.</p>
+<p>The Urban is positioned as a simpler, more affordable version of the MG4 hatchback, with a 43 kWh or 54 kWh battery and a focus on urban use rather than outright performance. For city drivers, the trade-off makes sense: you're getting the MG4's underlying rear-drive platform, the brand's established dealer network, and the 10-year/250,000 km warranty potential — all at $31,990.</p>
+<p>The important caveat is timing: the MG4 Urban was not yet in dealers as of this guide's publication (arriving April 2026). Specifications are not yet fully confirmed, and independent reviews are not available. The estimates above are based on manufacturer communication and are subject to change.</p>
+<p>For buyers who can wait a few weeks, this may well become the best value urban EV in Australia. For buyers who need to act now, the standard MG4 or BYD Dolphin are the more proven options.</p>`,
+    caveats: "ARRIVING APRIL 2026 — not yet available. Specs are preliminary. Full independent reviews not yet published. Confirm final pricing and specs at dealer."
+  }
+];
+
+function calcScore(v) {
+  const p = (v.scores.performance / 100) * 40;
+  const s = (v.scores.support / 100) * 30;
+  const w = (v.scores.warranty / 100) * 20;
+  const b = (v.scores.brand / 100) * 10;
+  return Math.round(p + s + w + b);
+}
+
+function getRankClass(rank) {
+  if (rank === 1) return 'top1';
+  if (rank === 2) return 'top2';
+  if (rank === 3) return 'top3';
+  return '';
+}
+
+function scoreColor(val) {
+  if (val >= 75) return '#1a6b3a';
+  if (val >= 60) return '#b8962a';
+  return '#9a2020';
+}
+
+function renderCard(v, rank) {
+  const score = calcScore(v);
+  const pillsHtml = v.pills.map(p => `<span class="pill ${p.cls}">${p.label}</span>`).join('');
+
+  const specsHtml = Object.entries(v.specs).map(([k, val]) =>
+    `<div class="spec-row"><span class="spec-key">${k}</span><span class="spec-val">${val}</span></div>`
+  ).join('');
+
+  const scoreBD = [
+    { label: 'Performance', weight: '40%', val: v.scores.performance, color: '#1a4a7a' },
+    { label: 'Support Network', weight: '30%', val: v.scores.support, color: '#1a6b3a' },
+    { label: 'Warranty', weight: '20%', val: v.scores.warranty, color: '#b8962a' },
+    { label: 'Brand Recognition', weight: '10%', val: v.scores.brand, color: '#6b3a8a' }
+  ];
+
+  const sbHtml = scoreBD.map(s => `
+    <div class="score-item">
+      <div class="score-item-label">${s.label} <span>${s.val}/100 (${s.weight})</span></div>
+      <div class="score-item-bar"><div class="score-item-fill" style="width:${s.val}%;background:${s.color};"></div></div>
+    </div>
+  `).join('');
+
+  const thumbHtml = `<img class="car-thumb" src="${v.thumb}" alt="${v.name}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" loading="lazy">
+    <div class="car-thumb-placeholder" style="display:none;">${v.thumbFallback}</div>`;
+
+  return `
+  <div class="vehicle-card ${v.topPick ? 'top-ranked' : ''}" data-id="${v.id}" data-score="${score}" data-price="${v.priceNum}" data-range="${v.rangeKm}" data-name="${v.name}">
+    <div class="card-summary" onclick="toggleDetail('${v.id}')">
+      <div style="overflow:hidden;border-radius:13px 0 0 0;">${thumbHtml}</div>
+      <div class="card-main">
+        <div class="car-rank-name">
+          <div class="rank-num ${getRankClass(rank)}">${rank}</div>
+          <span class="car-title">${v.name}</span>
+          <span class="car-type-pill">${v.type}</span>
+          <span class="car-type-pill" style="background:#f5f0e8;border-color:#d8d0b8;">${v.madeInFlag} ${v.madeIn}</span>
+          ${v.topPick ? '<span class="top-pick-badge">⭐ Top Pick</span>' : ''}
+        </div>
+        <div class="car-summary-text">${v.summary}</div>
+        <div class="card-pills">${pillsHtml}</div>
+      </div>
+      <div class="card-score-panel">
+        <div class="score-label">Score</div>
+        <div class="score-big" style="color:${scoreColor(score)};">${score}</div>
+        <div class="score-bar-mini"><div class="score-bar-mini-fill" style="width:${score}%;background:${scoreColor(score)};"></div></div>
+        <div class="score-label" style="margin-top:2px;">/100</div>
+      </div>
+    </div>
+
+    <div class="expand-bar" onclick="toggleDetail('${v.id}')">
+      <div class="expand-bar-left">
+        <span class="price-display">${v.price}</span>
+        <span class="range-display">Range: ${v.rangeDisplay}</span>
+        <span style="font-size:12px;color:var(--muted);">Warranty: ${v.warranty.vehicle}</span>
+      </div>
+      <div class="expand-btn">
+        Full assessment <div class="expand-icon" id="icon-${v.id}">+</div>
+      </div>
+    </div>
+
+    <div class="detail-panel" id="detail-${v.id}">
+      <div class="verdict-box"><strong>Verdict:</strong> ${v.verdict}</div>
+
+      <div class="score-breakdown">${sbHtml}</div>
+
+      <div class="detail-grid">
+        <div class="detail-section">
+          <h3>Specifications</h3>
+          <div class="spec-row"><span class="spec-key">Manufactured in</span><span class="spec-val">${v.madeInFlag} ${v.madeIn}</span></div>
+          ${specsHtml}
+        </div>
+        <div class="detail-section">
+          <h3>Warranty Coverage</h3>
+          <div class="spec-row"><span class="spec-key">Vehicle</span><span class="spec-val">${v.warranty.vehicle}</span></div>
+          <div class="spec-row"><span class="spec-key">Battery</span><span class="spec-val">${v.warranty.battery}</span></div>
+          <h3 style="margin-top:16px;">Score Breakdown</h3>
+          <div class="spec-row"><span class="spec-key">Performance (×40%)</span><span class="spec-val" style="color:var(--blue);">${v.scores.performance}/100 → ${(v.scores.performance*0.4).toFixed(1)} pts</span></div>
+          <div class="spec-row"><span class="spec-key">Support (×30%)</span><span class="spec-val" style="color:var(--accent);">${v.scores.support}/100 → ${(v.scores.support*0.3).toFixed(1)} pts</span></div>
+          <div class="spec-row"><span class="spec-key">Warranty (×20%)</span><span class="spec-val" style="color:var(--gold);">${v.scores.warranty}/100 → ${(v.scores.warranty*0.2).toFixed(1)} pts</span></div>
+          <div class="spec-row"><span class="spec-key">Brand (×10%)</span><span class="spec-val">${v.scores.brand}/100 → ${(v.scores.brand*0.1).toFixed(1)} pts</span></div>
+          <div class="spec-row" style="border-top:2px solid var(--border);margin-top:4px;padding-top:8px;"><span class="spec-key" style="font-weight:600;">Total Score</span><span class="spec-val" style="font-weight:700;font-size:16px;color:${scoreColor(calcScore(v))};">${calcScore(v)}/100</span></div>
+        </div>
+      </div>
+
+      <div class="full-assessment">${v.assessment}</div>
+
+      ${v.caveats ? `<div class="caveats"><strong>⚠️ Key caveats:</strong> ${v.caveats}</div>` : ''}
+
+      <div style="margin-top:16px;">
+        <a href="${v.website}" target="_blank" rel="noopener" class="website-link">
+          Visit ${v.websiteLabel} →
+        </a>
+      </div>
+    </div>
+  </div>`;
+}
+
+function sortedVehicles(key) {
+  const sorted = [...vehicles];
+  if (key === 'score') sorted.sort((a, b) => calcScore(b) - calcScore(a));
+  else if (key === 'price') sorted.sort((a, b) => a.priceNum - b.priceNum);
+  else if (key === 'range') sorted.sort((a, b) => b.rangeKm - a.rangeKm);
+  else if (key === 'name') sorted.sort((a, b) => a.name.localeCompare(b.name));
+  return sorted;
+}
+
+function renderAll(key) {
+  const container = document.getElementById('cards-container');
+  const sorted = sortedVehicles(key);
+  container.innerHTML = sorted.map((v, i) => renderCard(v, i + 1)).join('');
+  document.getElementById('results-count').textContent = `${sorted.length} vehicles`;
+}
+
+function toggleDetail(id) {
+  const panel = document.getElementById('detail-' + id);
+  const icon = document.getElementById('icon-' + id);
+  const isOpen = panel.classList.contains('open');
+  panel.classList.toggle('open', !isOpen);
+  icon.classList.toggle('open', !isOpen);
+}
+
+function sortCards(key, btn) {
+  document.querySelectorAll('.sort-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderAll(key);
+}
+
+renderAll('score');
+</script>
+
+</body>
+</html>
